@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#fdf8f3" />
+  <circle cx="200" cy="112" r="76" fill="#ffffff" stroke="#e6d5c1" stroke-width="3" />
+
+  
+  <ellipse cx="188" cy="128" rx="42" ry="12" fill="#fffaf5" stroke="#8c4a1b" stroke-width="3" />
+  <path d="M146 128 C148 144 228 144 230 128" fill="none" stroke="#8c4a1b" stroke-width="3" />
+  <path d="M165 123 Q188 106 211 123" fill="#fde68a" stroke="#b45309" stroke-width="2" />
+
+  
+  <path d="M134 134 L139 102 C140 97 149 97 150 102 L154 134 Z" fill="#fef3c7" stroke="#8c4a1b" stroke-width="2.5" />
+  <path d="M141 98 Q144 86 153 89" fill="none" stroke="#8c4a1b" stroke-width="2.5" />
+
+  
+  <ellipse cx="242" cy="129" rx="14" ry="6" fill="#fef3c7" stroke="#8c4a1b" stroke-width="2.5" />
+  <circle cx="239" cy="125" r="3" fill="#78350f" />
+  <circle cx="247" cy="125" r="3" fill="#78350f" />
+
+  
+  <text x="200" y="214" font-family="Tahoma, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#4a2511">Castellina</text>
+  <text x="200" y="237" font-family="Tahoma, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#8c5a3c">أشهى الأطباق والضيافة السعودية</text>
+</svg>
