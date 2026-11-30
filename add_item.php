@@ -109,12 +109,14 @@ require_once 'includes/header.php';
         </div>
     <?php endif; ?>
 
-    <form action="add_item.php" method="POST" enctype="multipart/form-data" class="styled-form" id="itemForm" novalidate>
+    <form action="add_item.php" method="POST" enctype="multipart/form-data" class="styled-form" id="itemForm"
+        novalidate>
         <input type="hidden" name="csrf_token" value="<?= e(generateCsrfToken()) ?>">
 
         <div class="form-group">
             <label for="name">اسم الصنف <span class="required">*</span></label>
-            <input type="text" id="name" name="name" value="<?= e($old['name']) ?>" placeholder="مثال: ستيك لحم مشوي" required>
+            <input type="text" id="name" name="name" value="<?= e($old['name']) ?>" placeholder="مثال: ستيك لحم مشوي"
+                required>
             <small class="error-msg" id="nameError"></small>
         </div>
 
@@ -134,14 +136,16 @@ require_once 'includes/header.php';
 
             <div class="form-group">
                 <label for="price">السعر (ر.س) <span class="required">*</span></label>
-                <input type="number" id="price" name="price" step="0.01" min="0.01" value="<?= e($old['price']) ?>" placeholder="0.00" required>
+                <input type="number" id="price" name="price" step="0.01" min="0.01" value="<?= e($old['price']) ?>"
+                    placeholder="0.00" required>
                 <small class="error-msg" id="priceError"></small>
             </div>
         </div>
 
         <div class="form-group">
             <label for="description">وصف الصنف</label>
-            <textarea id="description" name="description" rows="3" placeholder="اكتب وصفاً مختصراً للصنف..."><?= e($old['description']) ?></textarea>
+            <textarea id="description" name="description" rows="3"
+                placeholder="اكتب وصفاً مختصراً للصنف..."><?= e($old['description']) ?></textarea>
         </div>
 
         <div class="form-row">

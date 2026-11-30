@@ -14,7 +14,8 @@ require_once 'includes/header.php';
 <section class="welcome-banner">
     <div class="banner-content">
         <h2>أهلاً بكم في مطعم Castellina</h2>
-        <p>تصفح قائمتنا المتنوعة التي تضم أطباق الستيك والبيتزا والباستا، والمشروبات والعصائر الطازجة، والحلويات الفاخرة.</p>
+        <p>تصفح قائمتنا المتنوعة التي تضم أطباق الستيك والبيتزا والباستا، والمشروبات والعصائر الطازجة، والحلويات
+            الفاخرة.</p>
     </div>
 </section>
 
@@ -47,14 +48,9 @@ require_once 'includes/header.php';
             $descText = !empty($item['description']) ? $item['description'] : 'لا يوجد وصف إضافي لهذا الصنف.';
             ?>
             <article class="menu-card <?= !$isAvailable ? 'card-unavailable' : '' ?>"
-                data-category="<?= e($item['category']) ?>"
-                data-name="<?= e($item['name']) ?>"
-                data-price="<?= e($formattedPrice) ?>"
-                data-status="<?= e($item['availability']) ?>"
-                data-image="<?= e($imgSrc) ?>"
-                data-description="<?= e($descText) ?>"
-                tabindex="0"
-                role="button"
+                data-category="<?= e($item['category']) ?>" data-name="<?= e($item['name']) ?>"
+                data-price="<?= e($formattedPrice) ?>" data-status="<?= e($item['availability']) ?>"
+                data-image="<?= e($imgSrc) ?>" data-description="<?= e($descText) ?>" tabindex="0" role="button"
                 aria-label="عرض تفاصيل <?= e($item['name']) ?>">
                 <div class="card-image-wrapper">
                     <img src="<?= e($imgSrc) ?>" alt="<?= e($item['name']) ?>" loading="lazy">

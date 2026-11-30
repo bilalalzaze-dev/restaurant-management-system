@@ -7,7 +7,7 @@
     </div>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=16"></script>
 </body>
 
 </html>

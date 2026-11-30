@@ -57,14 +57,14 @@ require_once 'includes/header.php';
     </div>
 
     <?php if (!empty($errors)): ?>
-        <div class="alert alert-error">
-            <strong>تعذر تسجيل الدخول:</strong>
-            <ul>
-                <?php foreach ($errors as $error): ?>
-                    <li><?= e($error) ?></li>
-                <?php endforeach; ?>
-            </ul>
-        </div>
+    <div class="alert alert-error">
+        <strong>تعذر تسجيل الدخول:</strong>
+        <ul>
+            <?php foreach ($errors as $error): ?>
+            <li><?= e($error) ?></li>
+            <?php endforeach; ?>
+        </ul>
+    </div>
     <?php endif; ?>
 
     <form action="login.php" method="POST" class="styled-form" id="loginForm" novalidate>
@@ -72,7 +72,8 @@ require_once 'includes/header.php';
 
         <div class="form-group">
             <label for="username">اسم المستخدم <span class="required">*</span></label>
-            <input type="text" id="username" name="username" value="<?= e($usernameInput) ?>" placeholder="admin" required>
+            <input type="text" id="username" name="username" value="<?= e($usernameInput) ?>" placeholder="admin"
+                required>
             <small class="error-msg" id="usernameError"></small>
         </div>
 

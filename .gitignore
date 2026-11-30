@@ -8,4 +8,4 @@ Thumbs.db
 .idea/
 
 # تجاهل الصور المرفوعة أثناء التجارب مع الإبقاء على الصور الأساسية الثمانية
-uploads/food_*config/db.php
+uploads/food_*

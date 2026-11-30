@@ -177,13 +177,3 @@ function displayFlashMessage(): void
         unset($_SESSION['flash']);
     }
 }
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
-  <rect width="600" height="400" fill="#f1f5f9"/>
-  <circle cx="300" cy="175" r="78" fill="#ffffff" stroke="#cbd5e1" stroke-width="6"/>
-  <circle cx="300" cy="175" r="54" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-dasharray="8 6"/>
-  <path d="M275 165 Q300 135 325 165 Z" fill="#c2410c"/>
-  <rect x="268" y="172" width="64" height="10" rx="5" fill="#1e293b"/>
-  <text x="300" y="295" font-family="Tahoma, Arial, sans-serif" font-size="22" font-weight="bold" fill="#475569" text-anchor="middle">Castellina Restaurant</text>
-  <text x="300" y="325" font-family="Tahoma, Arial, sans-serif" font-size="16" fill="#94a3b8" text-anchor="middle">صورة الصنف غير متوفرة حالياً</text>
-</svg>

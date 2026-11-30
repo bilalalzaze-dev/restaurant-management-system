@@ -1,5 +1,0 @@
-# منع تنفيذ أي ملفات PHP أو سكربتات داخل مجلد الصور المرفوعة
-<FilesMatch "\.(php|php5|phtml|pl|py|jsp|asp|htm|shtml|sh|cgi)$">
-    Require all denied
-</FilesMatch>
-Options -Indexes

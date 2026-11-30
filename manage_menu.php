@@ -106,17 +106,16 @@ require_once 'includes/header.php';
                         <td><span class="pill-category"><?= e($item['category']) ?></span></td>
                         <td class="price-cell"><?= number_format((float)$item['price'], 2) ?> ر.س</td>
                         <td>
-                            <button type="button"
-                                class="status-toggle-btn <?= $isAvailable ? 'btn-avail' : 'btn-unavail' ?>"
-                                data-id="<?= (int)$item['id'] ?>"
-                                title="انقر لتبديل حالة التوفر فوراً">
+                            <button type="button" class="status-toggle-btn <?= $isAvailable ? 'btn-avail' : 'btn-unavail' ?>"
+                                data-id="<?= (int)$item['id'] ?>" title="انقر لتبديل حالة التوفر فوراً">
                                 <?= e($item['availability']) ?>
                             </button>
                         </td>
                         <td class="actions-cell">
                             <a href="edit_item.php?id=<?= (int)$item['id'] ?>" class="btn btn-sm btn-edit">تعديل</a>
 
-                            <form action="manage_menu.php" method="POST" class="inline-form delete-form" data-item-name="<?= e($item['name']) ?>">
+                            <form action="manage_menu.php" method="POST" class="inline-form delete-form"
+                                data-item-name="<?= e($item['name']) ?>">
                                 <input type="hidden" name="csrf_token" value="<?= e(generateCsrfToken()) ?>">
                                 <input type="hidden" name="delete_id" value="<?= (int)$item['id'] ?>">
                                 <button type="submit" class="btn btn-sm btn-delete">حذف</button>

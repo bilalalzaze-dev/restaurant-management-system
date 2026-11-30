@@ -107,16 +107,17 @@ require_once 'includes/header.php';
     </div>
 
     <?php if (!empty($errors)): ?>
-        <div class="alert alert-error">
-            <ul>
-                <?php foreach ($errors as $error): ?>
-                    <li><?= e($error) ?></li>
-                <?php endforeach; ?>
-            </ul>
-        </div>
+    <div class="alert alert-error">
+        <ul>
+            <?php foreach ($errors as $error): ?>
+            <li><?= e($error) ?></li>
+            <?php endforeach; ?>
+        </ul>
+    </div>
     <?php endif; ?>
 
-    <form action="edit_item.php?id=<?= $id ?>" method="POST" enctype="multipart/form-data" class="styled-form" id="itemForm" novalidate>
+    <form action="edit_item.php?id=<?= $id ?>" method="POST" enctype="multipart/form-data" class="styled-form"
+        id="itemForm" novalidate>
         <input type="hidden" name="csrf_token" value="<?= e(generateCsrfToken()) ?>">
 
         <div class="form-group">
@@ -130,9 +131,9 @@ require_once 'includes/header.php';
                 <label for="category">الفئة <span class="required">*</span></label>
                 <select id="category" name="category" required>
                     <?php foreach ($categories as $cat): ?>
-                        <option value="<?= e($cat) ?>" <?= $old['category'] === $cat ? 'selected' : '' ?>>
-                            <?= e($cat) ?>
-                        </option>
+                    <option value="<?= e($cat) ?>" <?= $old['category'] === $cat ? 'selected' : '' ?>>
+                        <?= e($cat) ?>
+                    </option>
                     <?php endforeach; ?>
                 </select>
                 <small class="error-msg" id="categoryError"></small>
@@ -140,7 +141,8 @@ require_once 'includes/header.php';
 
             <div class="form-group">
                 <label for="price">السعر (ر.س) <span class="required">*</span></label>
-                <input type="number" id="price" name="price" step="0.01" min="0.01" value="<?= e($old['price']) ?>" required>
+                <input type="number" id="price" name="price" step="0.01" min="0.01" value="<?= e($old['price']) ?>"
+                    required>
                 <small class="error-msg" id="priceError"></small>
             </div>
         </div>
@@ -155,9 +157,9 @@ require_once 'includes/header.php';
                 <label for="availability">حالة التوفر <span class="required">*</span></label>
                 <select id="availability" name="availability" required>
                     <?php foreach ($statuses as $status): ?>
-                        <option value="<?= e($status) ?>" <?= $old['availability'] === $status ? 'selected' : '' ?>>
-                            <?= e($status) ?>
-                        </option>
+                    <option value="<?= e($status) ?>" <?= $old['availability'] === $status ? 'selected' : '' ?>>
+                        <?= e($status) ?>
+                    </option>
                     <?php endforeach; ?>
                 </select>
             </div>

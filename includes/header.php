@@ -14,7 +14,7 @@ $csrfToken = generateCsrfToken();
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=16">
 </head>
 
 <body>
@@ -39,7 +39,8 @@ $csrfToken = generateCsrfToken();
                     <a href="add_item.php" class="<?= $currentPage === 'add_item.php' ? 'active' : '' ?>">
                         + إضافة عنصر جديد
                     </a>
-                    <a href="manage_menu.php" class="<?= in_array($currentPage, ['manage_menu.php', 'edit_item.php'], true) ? 'active' : '' ?>">
+                    <a href="manage_menu.php"
+                        class="<?= in_array($currentPage, ['manage_menu.php', 'edit_item.php'], true) ? 'active' : '' ?>">
                         إدارة القائمة
                     </a>
                     <a href="logout.php" class="nav-logout">
