@@ -3,8 +3,8 @@
 A full-stack web application built with **HTML5, CSS3, JavaScript (ES6 / Fetch API), PHP 8+ (PDO), and MySQL** that allows restaurant administrators to manage menu items dynamically while providing customers with a clean, responsive online menu.
 
 ## Live Demo
-- **Public Menu:** [https://castellina-menu.freedev.app/](https://castellina-menu.freedev.app/)
-- **Admin Login:** [https://castellina-menu.freedev.app/login.php](https://castellina-menu.freedev.app/login.php)
+- **Public Menu:** [https://castellina-menu.freehosting.dev/](https://castellina-menu.freehosting.dev/)
+- **Admin Login:** [https://castellina-menu.freehosting.dev/login.php](https://castellina-menu.freehosting.dev/login.php)
 
 ## Key Features
 - **Customer Menu View (`index.php`):** Responsive CSS Grid layout displaying dishes, drinks, and desserts with instant category filtering (no page reload), availability badges, and a quick-view item details modal.
